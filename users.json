@@ -1,0 +1,13 @@
+{
+  "pappu": {
+    "username": "pappu",
+    "display_name": "pappu",
+    "role": "user",
+    "active": true,
+    "created_at": "2026-12-18T20:07:13",
+    "credentials": {
+      "salt": "b0f779c8ccb5219230ad00829daea483",
+      "password_hash": "79ea63f8ca363673d8021860b31b2cdf2aa1a02ea0da2ec47b6e938fdb4aca77"
+    }
+  }
+}

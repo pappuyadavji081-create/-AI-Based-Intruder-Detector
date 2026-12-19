@@ -1,0 +1,183 @@
+/* DOOMSNIGHT 2026 - FULL PAGE THEME */
+
+html,
+body,
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+section[data-testid="stMain"] {
+    background: #080d1a !important;
+    color: #e5efff !important;
+}
+
+/* Main content */
+[data-testid="stMain"] {
+    background-color: #080d1a !important;
+}
+
+[data-testid="stMainBlockContainer"] {
+    background: #080d1a !important;
+}
+
+/* All content blocks */
+[data-testid="stVerticalBlock"],
+[data-testid="stHorizontalBlock"] {
+    background-color: transparent !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #0d1528 !important;
+}
+
+/* Header */
+[data-testid="stHeader"] {
+    background: #080d1a !important;
+}
+
+/* Text */
+.stMarkdown,
+.stMarkdown p,
+.stMarkdown label,
+h1, h2, h3, h4, h5, h6 {
+    color: #e5efff !important;
+}
+
+/* Cyan headings */
+h1, h2, h3 {
+    color: #55dfff !important;
+}
+
+/* Metric labels and values */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricValue"] {
+    color: #55dfff !important;
+}
+
+/* DOOMSNIGHT - FORCE FULL APP BACKGROUND */
+
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"],
+[data-testid="stMainBlockContainer"],
+[data-testid="stVerticalBlock"],
+.main,
+.block-container {
+    background-color: #080d1a !important;
+    background-image: none !important;
+}
+
+/* Main dashboard area */
+[data-testid="stAppViewContainer"] > section,
+[data-testid="stMain"] > div,
+[data-testid="stMainBlockContainer"] {
+    background: #080d1a !important;
+}
+
+/* Text visibility */
+[data-testid="stMain"] p,
+[data-testid="stMain"] label,
+[data-testid="stMain"] span {
+    color: #e5efff;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #0d1528 !important;
+}
+
+
+/* READABLE DOOMSNIGHT UI */
+
+[data-testid="stAppViewContainer"] {
+    color: #f0f6ff !important;
+}
+
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stMarkdownContainer"] li,
+[data-testid="stCaptionContainer"],
+[data-testid="stMetricLabel"],
+[data-testid="stMetricValue"] {
+    color: #e5efff !important;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button {
+    background: #12304b !important;
+    color: #ffffff !important;
+    border: 1px solid #35cfff !important;
+    font-weight: 600 !important;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #087da5 !important;
+    color: #ffffff !important;
+}
+
+/* Dropdowns and inputs */
+.stSelectbox div[data-baseweb="select"],
+.stTextInput input,
+.stTextArea textarea {
+    background: #14243b !important;
+    color: #ffffff !important;
+}
+
+/* Input placeholders */
+.stTextInput input::placeholder {
+    color: #b9c9dc !important;
+}
+
+
+/* SUPERHERO WATERMARK BACKGROUND */
+[data-testid="stMain"] {
+    position: relative;
+    isolation: isolate;
+}
+
+[data-testid="stMain"]::before {
+    content: "🦸";
+    position: fixed;
+    right: 4%;
+    top: 25%;
+    font-size: 260px;
+    opacity: 0.09;
+    filter: drop-shadow(0 0 35px #00cfff);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Keep dashboard content readable */
+[data-testid="stMain"] > div {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* FIX: VISIBLE SUPERHERO WATERMARK */
+
+[data-testid="stMain"] {
+    position: relative !important;
+    isolation: isolate !important;
+}
+
+[data-testid="stMain"]::before {
+    content: "🦸";
+    position: fixed !important;
+    right: 5% !important;
+    top: 25% !important;
+    font-size: 280px !important;
+    opacity: 0.18 !important;
+    filter: drop-shadow(0 0 35px #00d9ff);
+    pointer-events: none !important;
+    z-index: 0 !important;
+}
+
+[data-testid="stMainBlockContainer"] {
+    position: relative !important;
+    z-index: 1 !important;
+    background: transparent !important;
+}
+
